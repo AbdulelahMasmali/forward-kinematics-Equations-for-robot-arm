@@ -1,0 +1,1 @@
+# forward-kinematics-Equations-for-robot-arm
